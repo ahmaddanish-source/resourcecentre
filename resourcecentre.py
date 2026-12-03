@@ -20,6 +20,10 @@ laptops = [
     ["L003", "HP Pavilion Plus 14", "Yes", ""],
 ]
 
+def print_header(message):
+    print("\n==============================================")
+    print(message)
+    print("==============================================")
 
 def count_available(items): 
     count = 0 
@@ -50,10 +54,7 @@ def go():
     while choice != MENU_MIN:
 
         if choice == 1:
-            print("")
-            print("==============================================")
-            print("Add an item")
-            print("==============================================")
+            print_header("Add item")
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
